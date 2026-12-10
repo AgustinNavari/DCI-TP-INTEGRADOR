@@ -10,6 +10,7 @@
 		(rev "0.1")
 		(company "Agustín Navari")
 		(comment 1 "Driver TB67S249FTG. Basado en Pololu 2973.")
+		(comment 2 "Licencia: CC BY 4.0")
 	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
