@@ -8,7 +8,14 @@
 	)
 	(paper "A4")
 	(title_block
+		(title "Shield de motor paso a paso para Nano ESP32")
+		(date "2026-12-10")
+		(rev "1.0")
+		(company "Agustín Navari")
+		(comment 1 "Driver TB67S249FTG. Basado en Pololu 2973.")
 		(comment 2 "Licencia: CC BY 4.0")
+		(comment 3 "Terminación superficial:  HASL sin plomo")
+		(comment 4 "grillas principales 1 mm y 0,25 mm.")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -76,7 +83,7 @@
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
 			)
-			(copper_finish "None")
+			(copper_finish "HAL lead-free")
 			(dielectric_constraints no)
 		)
 		(pad_to_mask_clearance 0)
@@ -8893,6 +8900,7 @@
 		(property "Reference" "FID3"
 			(at 0 -3 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "469d3703-8b66-4ddb-9bb1-3b6f6441699b")
 			(effects
 				(font
@@ -16892,6 +16900,7 @@
 		(property "Reference" "FID2"
 			(at 4 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "86eb4e7a-9f1e-4467-a9de-ba5680bbd2d0")
 			(effects
 				(font
@@ -20204,6 +20213,7 @@
 		(property "Reference" "FID1"
 			(at 3 2 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f3650282-6628-4108-9647-782b0d4ae340")
 			(effects
 				(font
