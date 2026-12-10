@@ -89,7 +89,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -8878,6 +8877,124 @@
 		)
 		(embedded_fonts no)
 	)
+	(footprint "Fiducial:Fiducial_1mm_Mask3mm"
+		(layer "F.Cu")
+		(uuid "4a300b2c-34c4-44e5-a5a1-8403a3189e88")
+		(at 178 78)
+		(descr "Fiducial, circular marking, 1mm bare copper, 3mm soldermask opening (recommended)")
+		(tags "fiducial")
+		(property "Reference" "FID3"
+			(at 0 -3 0)
+			(layer "F.SilkS")
+			(uuid "469d3703-8b66-4ddb-9bb1-3b6f6441699b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 2.45 0)
+			(layer "F.Fab")
+			(uuid "71fceef1-0600-4cdc-92c4-b6a6f6e43646")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07a2269e-5d95-4f62-82ec-64d345e88372")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0dc3d418-cf08-4d07-a20d-1fcb09b9d934")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "47d26074-e52c-4ff4-8e9c-497598b2bd50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/7294ebd7-6b04-47e5-bedc-64468d54bccb")
+		(sheetname "/")
+		(sheetfile "NanoESP_TB67S249FTG_DriverShield.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.75 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "14899131-195d-483b-b065-4b3e61dd06df")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6d3b0826-6908-4e5b-b2f7-a6c239ae2cfc")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f92aadc3-0386-48f3-b941-c17987a8cc40")
+			(effects
+				(font
+					(size 0.75 0.75)
+					(thickness 0.11)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(property pad_prop_fiducial_glob)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 1)
+			(clearance 1.1)
+			(uuid "3c04b796-7711-4c8b-b1eb-7307e89895e4")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "4a8b19c6-e2b0-49c4-a6b7-bce292e3fadb")
@@ -11283,7 +11400,7 @@
 		(descr "Through hole straight socket strip, 2x15, 2.54mm pitch, double rows (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 2x15 2.54mm double row")
 		(property "Reference" "J1"
-			(at 3 35.72 0)
+			(at 3.5 -1.03 0)
 			(layer "F.SilkS")
 			(uuid "0de830fa-58fe-49a3-b2da-65d5ee15056d")
 			(effects
@@ -16759,6 +16876,124 @@
 			)
 		)
 	)
+	(footprint "Fiducial:Fiducial_1mm_Mask3mm"
+		(layer "F.Cu")
+		(uuid "ca78eedd-8fd8-478f-91c6-817a6956b430")
+		(at 175 120)
+		(descr "Fiducial, circular marking, 1mm bare copper, 3mm soldermask opening (recommended)")
+		(tags "fiducial")
+		(property "Reference" "FID2"
+			(at 4 0 0)
+			(layer "F.SilkS")
+			(uuid "86eb4e7a-9f1e-4467-a9de-ba5680bbd2d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 2.45 0)
+			(layer "F.Fab")
+			(uuid "8b45f7d3-6daa-404f-b859-45933e302e1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c4bc2a7-d7a9-4cfa-b7a9-f36796d19c5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af11ac98-2123-412d-84ce-158a0c72aa22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4700e903-1013-471a-b11b-2cb205ceb65c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/fda29bf3-e12f-4769-b108-80936b2fde16")
+		(sheetname "/")
+		(sheetfile "NanoESP_TB67S249FTG_DriverShield.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.75 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d76a7ac6-0c9a-43e6-b8a1-3f267c85a132")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "bfb43bd5-15cc-46ca-a24f-351a356098b1")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "a7ba168d-56c6-4529-a916-ae19af8e3deb")
+			(effects
+				(font
+					(size 0.75 0.75)
+					(thickness 0.11)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(property pad_prop_fiducial_glob)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 1)
+			(clearance 1.1)
+			(uuid "47ba090e-1b86-4893-a39f-21d92b1dc4c2")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "ccf55f4b-b73a-4af5-9871-6135e1fd7030")
@@ -19953,6 +20188,124 @@
 			)
 		)
 	)
+	(footprint "Fiducial:Fiducial_1mm_Mask3mm"
+		(layer "F.Cu")
+		(uuid "f32e2167-2221-4bc5-b60d-97453d8c1125")
+		(at 105 124)
+		(descr "Fiducial, circular marking, 1mm bare copper, 3mm soldermask opening (recommended)")
+		(tags "fiducial")
+		(property "Reference" "FID1"
+			(at 3 2 0)
+			(layer "F.SilkS")
+			(uuid "f3650282-6628-4108-9647-782b0d4ae340")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 2.45 0)
+			(layer "F.Fab")
+			(uuid "901daaf7-3ac0-4d5d-9f5e-eb25863019c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "227ef3ad-3600-495f-86af-400dbcd690d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ab67f5d-b2be-45b5-a054-e7580d650689")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f0380574-ca33-4742-9094-99dda6891ff9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Fiducial*")
+		(path "/472b1891-96e5-4910-8a14-bf797944f5b0")
+		(sheetname "/")
+		(sheetfile "NanoESP_TB67S249FTG_DriverShield.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.75 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "626a32ff-598d-4a86-9b1e-799a012e65b8")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "64898f87-bc99-4837-a6ef-55dc365d2d73")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4e266184-a004-4dc1-9f68-d56f4f161ea8")
+			(effects
+				(font
+					(size 0.75 0.75)
+					(thickness 0.11)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(property pad_prop_fiducial_glob)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 1)
+			(clearance 1.1)
+			(uuid "50946547-44b6-41c0-b9be-cf6dad51cffe")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f4b72135-70df-4b65-85f3-7966391f22c2")
@@ -22135,12 +22488,12 @@
 		(uuid "04cbb516-44f3-49fc-9fc7-3d1a60c09ddb")
 	)
 	(segment
-		(start 99 92)
-		(end 101.85 94.85)
+		(start 108.25 88.75)
+		(end 100.25 88.75)
 		(width 0.8)
 		(layer "F.Cu")
 		(net "/VM")
-		(uuid "0828f0f8-31f7-47fc-9850-262e16f60627")
+		(uuid "0bd859eb-2b72-4e66-9f84-f7592b813e05")
 	)
 	(segment
 		(start 128 89.5)
@@ -22167,14 +22520,6 @@
 		(uuid "0fa422d4-f778-4f45-ad3d-71a92a4fc561")
 	)
 	(segment
-		(start 100.25 88.75)
-		(end 99 90)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "/VM")
-		(uuid "177f0cbb-0e52-4f9e-9561-d9ecb3e57088")
-	)
-	(segment
 		(start 118.503199 89.503199)
 		(end 119.746802 89.503199)
 		(width 0.2)
@@ -22183,12 +22528,28 @@
 		(uuid "1fcc7730-8b04-491c-b11b-3ce3e4745c08")
 	)
 	(segment
-		(start 100.25 88.75)
-		(end 104 88.75)
+		(start 101.85 94.85)
+		(end 101.85 95.5)
 		(width 0.8)
 		(layer "F.Cu")
 		(net "/VM")
-		(uuid "210b5671-88ee-45e3-b459-5dfcb837146b")
+		(uuid "224eaaf0-d8d8-4345-90c5-4d44bf762609")
+	)
+	(segment
+		(start 99.5 92.5)
+		(end 101.85 94.85)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "/VM")
+		(uuid "23d47880-aab6-423b-91b9-7b327b44b4bc")
+	)
+	(segment
+		(start 99.5 89.5)
+		(end 99.5 92.5)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "/VM")
+		(uuid "269a7891-ea29-4c3d-8be1-bba544958f19")
 	)
 	(segment
 		(start 108.5 88.75)
@@ -22247,14 +22608,6 @@
 		(uuid "5191fc6a-350e-4a9e-b73e-ffada3f6f8fb")
 	)
 	(segment
-		(start 104 88.75)
-		(end 105 88.75)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "/VM")
-		(uuid "532951ca-3401-44ca-ac33-28261c2e48de")
-	)
-	(segment
 		(start 101.85 102.95)
 		(end 102.15 103.25)
 		(width 0.8)
@@ -22271,14 +22624,6 @@
 		(uuid "5bf66119-e311-4ae7-9b7e-b27524167296")
 	)
 	(segment
-		(start 99 90)
-		(end 99 92)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "/VM")
-		(uuid "5d544a91-b2cb-4280-a6c3-eb7f20fa0d89")
-	)
-	(segment
 		(start 128.25 89.750001)
 		(end 128 89.5)
 		(width 0.2)
@@ -22293,14 +22638,6 @@
 		(layer "F.Cu")
 		(net "/VM")
 		(uuid "6cb6f1de-46a2-4164-92c2-823502242a40")
-	)
-	(segment
-		(start 101.85 94.85)
-		(end 101.85 95.5)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "/VM")
-		(uuid "78fe4b39-558b-410f-b83e-4042a75b4dc2")
 	)
 	(segment
 		(start 117.5 89.75)
@@ -22383,12 +22720,12 @@
 		(uuid "afec94fa-c6a4-410f-9b90-d917ead99a97")
 	)
 	(segment
-		(start 105 88.75)
-		(end 106 88.75)
+		(start 100.25 88.75)
+		(end 99.5 89.5)
 		(width 0.8)
 		(layer "F.Cu")
 		(net "/VM")
-		(uuid "cafe6276-e7ed-4ea8-98c7-04ffcaee4494")
+		(uuid "c3c642e5-4d77-47da-a444-f88948602eef")
 	)
 	(segment
 		(start 128.75 87.75)
@@ -22421,14 +22758,6 @@
 		(layer "F.Cu")
 		(net "/VM")
 		(uuid "edaec329-58e4-4d6d-9e81-3a3219f262bd")
-	)
-	(segment
-		(start 106 88.75)
-		(end 108.25 88.75)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "/VM")
-		(uuid "f51c23d1-18ad-4041-ab5a-ad79534491c0")
 	)
 	(segment
 		(start 117.5 89.75)
@@ -26570,28 +26899,44 @@
 		(uuid "ed1e724f-7fa0-40e0-9476-6ceff44923b6")
 	)
 	(segment
-		(start 181.23 78.33)
+		(start 182.02 80)
 		(end 182.46 79.56)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/D13{slash}SCK")
-		(uuid "4054de78-b384-4967-b73c-cc38c2ea965a")
+		(uuid "0070b624-fa9c-49d0-82e5-61479829a39d")
 	)
 	(segment
-		(start 157.11 78.33)
-		(end 181.23 78.33)
+		(start 175.187818 80)
+		(end 182.02 80)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/D13{slash}SCK")
-		(uuid "6f7aa618-9c08-413e-ad2b-cecbe0f16598")
+		(uuid "b1527b5b-4013-4055-942b-e783f8f79aaa")
 	)
 	(segment
 		(start 156.01 79.43)
-		(end 157.11 78.33)
+		(end 157.44 78)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/D13{slash}SCK")
-		(uuid "a3de76d7-b502-4f43-a481-683e13d17d0f")
+		(uuid "c9e15e02-050e-4180-bb01-870cea135ec5")
+	)
+	(segment
+		(start 173.187818 78)
+		(end 175.187818 80)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/D13{slash}SCK")
+		(uuid "d3afdf49-bb43-4f06-8745-4eb9a5b0e023")
+	)
+	(segment
+		(start 157.44 78)
+		(end 173.187818 78)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/D13{slash}SCK")
+		(uuid "e1fd1654-d4da-42ba-820f-df9c389756b9")
 	)
 	(segment
 		(start 182.46 82.1)
