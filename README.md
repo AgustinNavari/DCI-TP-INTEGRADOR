@@ -67,11 +67,7 @@ La propuesta del trabajo se encuentra en [doc/propuesta/README.md](doc/propuesta
 
 Abrir el archivo `.kicad_pro` ubicado en el directorio `pcb/` desde el administrador de proyectos de KiCad.
 
-Las bibliotecas y los modelos 3D propios se organizan dentro de `pcb/librerias/`, utilizando rutas relativas al proyecto mediante `${KIPRJMOD}`.
-
-Algunos modelos 3D estándar siguen dependiendo de las bibliotecas instaladas de KiCad. Al abrir el proyecto en otro equipo, se debe comprobar que todas las rutas se resuelvan y que la vista 3D se muestre completa. La consolidación de estos modelos dentro del proyecto queda como mejora pendiente.
-
-Los archivos del proyecto se desarrollan con KiCad 10. Se recomienda utilizar la misma versión principal al trabajar desde distintas computadoras.
+Las bibliotecas y los modelos 3D propios se organizan dentro de `pcb/librerias/`, utilizando rutas relativas al proyecto mediante `${KIPRJMOD}`. Algunos modelos 3D estándar siguen dependiendo de las bibliotecas instaladas de KiCad.
 
 ## Licencia
 
